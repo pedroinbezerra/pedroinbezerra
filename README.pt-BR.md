@@ -6,7 +6,7 @@
 
 <h1 align="center">Olá, eu sou o Pedro 👋</h1>
 
-<p align="center"><strong>Software & Applied AI Engineer | Founder at Flow Systems</strong></p>
+<p align="center"><strong>Engenheiro de Software e IA Aplicada | Fundador da Flow Systems</strong></p>
 
 <p align="center">Engenharia de Software · Inteligência Artificial Aplicada · Arquitetura de Sistemas · Engenharia de Produto</p>
 
@@ -85,9 +85,9 @@ Essa metodologia evolui continuamente por meio de experimentação prática, con
 
 | Empresa / Setor | Experiência e atuação |
 | --- | --- |
-| **Solar Coca-Cola** | Desenvolvimento de sistemas corporativos, integrações SAP, modernização de serviços legados e soluções relacionadas a recursos humanos, operações comerciais e logística. |
 | **Ioasys** | Engenharia backend, desenvolvimento de APIs, arquiteturas BFF e sistemas utilizando NestJS e DynamoDB. |
 | **Memora — Setor Público** | Desenvolvimento e modernização de sistemas governamentais, incluindo projetos relacionados ao Ministério da Integração e do Desenvolvimento Regional, à Casa Civil e à Presidência da República.<br><br>Experiência com Laravel, Oracle, PostgreSQL, PostGIS, integrações governamentais e autenticação Gov.br. |
+| **Solar Coca-Cola** | Desenvolvimento de sistemas corporativos, integrações SAP, modernização de serviços legados e soluções relacionadas a recursos humanos, operações comerciais e logística. |
 
 ## 🚀 Flow Systems
 

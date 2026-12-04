@@ -85,9 +85,9 @@ The methodology continues to evolve through practical experimentation, balancing
 
 | Company / Sector | Experience and focus |
 | --- | --- |
-| **Solar Coca-Cola** | Enterprise systems, SAP integrations, legacy service modernization and solutions supporting human resources, commercial operations and logistics. |
 | **Ioasys** | Backend engineering, API development, BFF architectures and systems using NestJS and DynamoDB. |
 | **Memora — Public Sector** | Development and modernization of Brazilian government systems, including projects involving the Ministry of Integration and Regional Development, the Civil House and the Presidency of Brazil.<br><br>Experience with Laravel, Oracle, PostgreSQL, PostGIS, government integrations and Gov.br authentication. |
+| **Solar Coca-Cola** | Enterprise systems, SAP integrations, legacy service modernization and solutions supporting human resources, commercial operations and logistics. |
 
 ## 🚀 Flow Systems
 
