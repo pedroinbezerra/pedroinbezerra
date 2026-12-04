@@ -1,12 +1,30 @@
-[English](./README.md) · **Português**
+<p align="right">
+  <a href="./README.md"><img src="https://flagcdn.com/w40/us.png" width="25" alt="English" /> English</a>
+  &nbsp; · &nbsp;
+  <a href="./README.pt-BR.md"><img src="https://flagcdn.com/w40/br.png" width="25" alt="Português" /> <strong>Português</strong></a>
+</p>
 
-# Olá, eu sou o Pedro 👋
+<h1 align="center">Olá, eu sou o Pedro 👋</h1>
 
-**Software & Applied AI Engineer | Founder at Flow Systems**
+<p align="center"><strong>Software & Applied AI Engineer | Founder at Flow Systems</strong></p>
 
-Engenharia de Software · Inteligência Artificial Aplicada · Arquitetura de Sistemas · Engenharia de Produto
+<p align="center">Engenharia de Software · Inteligência Artificial Aplicada · Arquitetura de Sistemas · Engenharia de Produto</p>
 
-## Sobre mim
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedroinbezerra/">
+    <img src="https://img.shields.io/badge/LinkedIn-pedroinbezerra-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://medium.com/@pedroigormt2214">
+    <img src="https://img.shields.io/badge/Medium-@pedroigormt2214-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" />
+  </a>
+  <a href="https://wa.me/5585986701595">
+    <img src="https://img.shields.io/badge/WhatsApp-Contato-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+</p>
+
+---
+
+## 👨‍💻 Sobre mim
 
 Sou engenheiro de software, graduado em Análise e Desenvolvimento de Sistemas, pós-graduado em Gestão de TI e fundador da Flow Systems.
 
@@ -16,7 +34,7 @@ Tenho uma forte identificação com a investigação técnica, a experimentaçã
 
 Acredito que a qualidade de uma solução não está necessariamente na sua complexidade, mas na sua capacidade de resolver problemas reais com simplicidade, eficiência e consistência.
 
-## Engenharia de Software
+## 🧰 Engenharia de Software
 
 Minha experiência profissional contempla:
 
@@ -27,14 +45,16 @@ Minha experiência profissional contempla:
 - Infraestrutura, cloud, serverless e CI/CD.
 - Desenvolvimento e evolução de produtos digitais.
 
-**Principais tecnologias**
+### Principais tecnologias
 
-- **Backend:** TypeScript, Node.js, NestJS, PHP, Laravel, Python e .NET.
-- **Frontend e Mobile:** React, Next.js, Angular, Kotlin e React Native.
-- **Dados:** PostgreSQL, Oracle, SQL Server, MongoDB, DynamoDB, PostGIS e Redis.
-- **Infraestrutura:** AWS, Vercel, Supabase, Neon, Docker, Linux e GitHub Actions.
+| Área | Tecnologias |
+| --- | --- |
+| **Backend** | TypeScript, Node.js, NestJS, PHP, Laravel, Python e .NET. |
+| **Frontend e Mobile** | React, Next.js, Angular, Kotlin e React Native. |
+| **Dados** | PostgreSQL, Oracle, SQL Server, MongoDB, DynamoDB, PostGIS e Redis. |
+| **Infraestrutura** | AWS, Vercel, Supabase, Neon, Docker, Linux e GitHub Actions. |
 
-## Inteligência Artificial Aplicada à Engenharia
+## 🤖 Inteligência Artificial Aplicada à Engenharia
 
 Meu interesse em inteligência artificial vai além da geração de código.
 
@@ -53,7 +73,7 @@ Minhas áreas de estudo e experimentação incluem:
 
 Defendo uma abordagem na qual a inteligência artificial amplia a capacidade humana de engenharia, sem substituir a responsabilidade sobre decisões técnicas e de produto.
 
-## Constituição de Projeto
+## 🧭 Constituição de Projeto
 
 Desenvolvo uma metodologia de engenharia assistida por IA baseada em princípios, contexto, especialização e governança.
 
@@ -61,36 +81,30 @@ Seu objetivo é permitir que agentes compreendam não apenas o código, mas tamb
 
 Essa metodologia evolui continuamente por meio de experimentação prática, considerando qualidade, autonomia, desempenho e eficiência no consumo de recursos.
 
-## Experiência profissional
+## 🏢 Experiência profissional
 
-### Solar Coca-Cola
+| Empresa / Setor | Experiência e atuação |
+| --- | --- |
+| **Solar Coca-Cola** | Desenvolvimento de sistemas corporativos, integrações SAP, modernização de serviços legados e soluções relacionadas a recursos humanos, operações comerciais e logística. |
+| **Ioasys** | Engenharia backend, desenvolvimento de APIs, arquiteturas BFF e sistemas utilizando NestJS e DynamoDB. |
+| **Memora — Setor Público** | Desenvolvimento e modernização de sistemas governamentais, incluindo projetos relacionados ao Ministério da Integração e do Desenvolvimento Regional, à Casa Civil e à Presidência da República.<br><br>Experiência com Laravel, Oracle, PostgreSQL, PostGIS, integrações governamentais e autenticação Gov.br. |
 
-Desenvolvimento de sistemas corporativos, integrações SAP, modernização de serviços legados e soluções relacionadas a recursos humanos, operações comerciais e logística.
-
-### Ioasys
-
-Engenharia backend, desenvolvimento de APIs, arquiteturas BFF e sistemas utilizando NestJS e DynamoDB.
-
-### Memora — Setor Público
-
-Desenvolvimento e modernização de sistemas governamentais, incluindo projetos relacionados ao Ministério da Integração e do Desenvolvimento Regional, à Casa Civil e à Presidência da República.
-
-Experiência com Laravel, Oracle, PostgreSQL, PostGIS, integrações governamentais e autenticação Gov.br.
-
-## Flow Systems
+## 🚀 Flow Systems
 
 Fundador de uma empresa de tecnologia voltada à construção de produtos digitais e soluções de software.
 
 Entre os produtos e iniciativas que desenvolvo estão:
 
-- **Flow MaAI:** atendimento, automação conversacional, inteligência artificial e gestão de operações via WhatsApp.
-- **Flow Vendas:** plataforma de gestão comercial e operacional.
-- **Flow Fiscal:** iniciativa de desenvolvimento de uma infraestrutura para integração e emissão de documentos fiscais eletrônicos.
-- **Ikkan:** projeto de orquestração de engenharia de software com inteligência artificial, agentes especializados e abordagem local-first.
+| Produto / Iniciativa | Descrição |
+| --- | --- |
+| **Flow MaAI** | atendimento, automação conversacional, inteligência artificial e gestão de operações via WhatsApp. |
+| **Flow Vendas** | plataforma de gestão comercial e operacional. |
+| **Flow Fiscal** | iniciativa de desenvolvimento de uma infraestrutura para integração e emissão de documentos fiscais eletrônicos. |
+| **Ikkan** | projeto de orquestração de engenharia de software com inteligência artificial, agentes especializados e abordagem local-first. |
 
 Busco transformar conhecimento técnico em produtos úteis, sustentáveis e capazes de evoluir continuamente.
 
-## Engenharia além do software
+## 🏍️ Engenharia além do software
 
 Minha curiosidade pela engenharia vai além do universo digital. Tenho interesse em mecânica, tecnologia automotiva, funcionamento de sistemas físicos e experimentação prática.
 
@@ -102,9 +116,9 @@ Um exemplo dessa trajetória é o projeto da Yamaha XTZ 125, que começou como u
 
 [Conheça o projeto XTZ 125](https://medium.com/@pedroigormt2214/xtz-125-parte-1-quando-uma-manuten%C3%A7%C3%A3o-simples-se-transformou-em-um-projeto-a27b6de913af)
 
-## Filosofia
+## 💡 Filosofia
 
-Compreender antes de modificar. Experimentar antes de concluir. Simplificar sem comprometer a qualidade.
+> **Compreender antes de modificar. Experimentar antes de concluir. Simplificar sem comprometer a qualidade.**
 
 Independentemente da tecnologia ou do domínio, meu interesse está em entender como os sistemas funcionam e como podem funcionar melhor.
 
