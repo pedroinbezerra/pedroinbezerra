@@ -1,234 +1,113 @@
-<p align="right">
-  <a href="./README.md">
-    <img src="https://flagcdn.com/w40/us.png" width="30" alt="English" title="English" />
-  </a>
-  &nbsp;
-  <a href="./README.pt-BR.md">
-    <img src="https://flagcdn.com/w40/br.png" width="30" alt="Português" title="Português" />
-  </a>
-</p>
+[English](./README.md) · **Português**
 
-<h1 align="center">Olá, eu sou o Pedro 👋</h1>
+# Olá, eu sou o Pedro 👋
 
-<p align="center">
-  <strong>Software & Applied AI Engineer</strong>
-</p>
+**Software & Applied AI Engineer | Founder at Flow Systems**
 
-<p align="center">
-  Backend Engineering · Applied AI · Cloud & Serverless · Product Engineering
-</p>
+Engenharia de Software · Inteligência Artificial Aplicada · Arquitetura de Sistemas · Engenharia de Produto
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pedroinbezerra/">
-    <img src="https://img.shields.io/badge/LinkedIn-pedroinbezerra-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://medium.com/@pedroigormt2214">
-    <img src="https://img.shields.io/badge/Medium-@pedroigormt2214-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="https://wa.me/5585986701595">
-    <img src="https://img.shields.io/badge/WhatsApp-Contato-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-</p>
+## Sobre mim
 
----
+Sou engenheiro de software, graduado em Análise e Desenvolvimento de Sistemas, pós-graduado em Gestão de TI e fundador da Flow Systems.
 
-## 👨‍💻 Sobre mim
+Minha trajetória envolve o desenvolvimento de sistemas corporativos e governamentais, modernização de aplicações legadas, integrações empresariais, arquitetura de software e construção de produtos digitais.
 
-Engenheiro de software com foco em **sistemas backend, aplicações corporativas, engenharia de produto e Applied AI**.
+Tenho uma forte identificação com a investigação técnica, a experimentação e a melhoria contínua de sistemas, processos e tecnologias.
 
-Minha principal experiência está em **TypeScript, Node.js, NestJS, PHP, Laravel e bancos de dados relacionais**, trabalhando com APIs, integrações corporativas, sistemas críticos de negócio, modernização de legados e ambientes de produção.
+Acredito que a qualidade de uma solução não está necessariamente na sua complexidade, mas na sua capacidade de resolver problemas reais com simplicidade, eficiência e consistência.
 
-Também projeto e publico aplicações utilizando **cloud e arquiteturas serverless**, incluindo **Vercel, Supabase, Neon, MongoDB Atlas e AWS**.
+## Engenharia de Software
 
-IA faz parte do meu **fluxo diário de engenharia de software** — em projetos pessoais, corporativos e do setor público.
+Minha experiência profissional contempla:
 
----
+- Arquitetura e desenvolvimento backend.
+- Sistemas distribuídos e integrações corporativas.
+- Modernização de sistemas legados.
+- Modelagem e otimização de bancos de dados.
+- Infraestrutura, cloud, serverless e CI/CD.
+- Desenvolvimento e evolução de produtos digitais.
 
-## 🧰 Stack de Engenharia
+**Principais tecnologias**
 
-| Área                   | Tecnologias                                                                         |
-| ---------------------- | ----------------------------------------------------------------------------------- |
-| **Backend**            | TypeScript · Node.js · NestJS · PHP · Laravel · .NET                                |
-| **Frontend**           | Next.js · React · Angular                                                           |
-| **Mobile**             | Kotlin · Jetpack Compose · React Native                                             |
-| **Bancos de Dados**    | PostgreSQL · Oracle · SQL Server · MongoDB · MySQL                                  |
-| **Mensageria & Cache** | RabbitMQ · Redis                                                                    |
-| **Cloud & Serverless** | Vercel · Supabase · Neon · MongoDB Atlas · AWS                                      |
-| **Infraestrutura**     | Docker · Nginx · PM2 · CI/CD                                                        |
-| **Arquitetura**        | REST APIs · Microsserviços · Monólitos · Serverless · PWA · Modernização de Legados |
+- **Backend:** TypeScript, Node.js, NestJS, PHP, Laravel, Python e .NET.
+- **Frontend e Mobile:** React, Next.js, Angular, Kotlin e React Native.
+- **Dados:** PostgreSQL, Oracle, SQL Server, MongoDB, DynamoDB, PostGIS e Redis.
+- **Infraestrutura:** AWS, Vercel, Supabase, Neon, Docker, Linux e GitHub Actions.
 
----
+## Inteligência Artificial Aplicada à Engenharia
 
-# 🤖 Applied AI Engineering
+Meu interesse em inteligência artificial vai além da geração de código.
 
-IA não é apenas uma ferramenta de autocomplete dentro do meu processo.
+Exploro como modelos de linguagem e agentes inteligentes podem contribuir para todo o ciclo de engenharia de software, desde a compreensão de problemas até a validação das soluções.
 
-Utilizo agentes de desenvolvimento e ferramentas baseadas em LLMs para **investigar sistemas, compreender regras de negócio, planejar alterações, implementar funcionalidades, revisar código, validar soluções, documentar decisões e evoluir produtos**.
+Minhas áreas de estudo e experimentação incluem:
 
-### Ferramentas
+- Engenharia de contexto.
+- Orquestração de agentes e múltiplos provedores de IA.
+- Constituições de projeto e governança de agentes.
+- Avaliação comparativa de modelos.
+- Inferência local e otimização computacional.
+- Automação de processos de engenharia.
+- Otimização de testes e consumo de recursos.
+- Integração entre ferramentas, agentes e ambientes de desenvolvimento.
 
-`Claude Code` · `OpenAI Codex` · `GitHub Copilot` · `Antigravity` · `Ollama` · `LLMs Locais`
+Defendo uma abordagem na qual a inteligência artificial amplia a capacidade humana de engenharia, sem substituir a responsabilidade sobre decisões técnicas e de produto.
 
-As ferramentas mudam.
+## Constituição de Projeto
 
-A **metodologia de engenharia construída ao redor delas** é o que realmente importa.
+Desenvolvo uma metodologia de engenharia assistida por IA baseada em princípios, contexto, especialização e governança.
 
----
+Seu objetivo é permitir que agentes compreendam não apenas o código, mas também a arquitetura, as regras de negócio e os objetivos do produto.
 
-## 🧭 Engenharia orientada por Constituição
+Essa metodologia evolui continuamente por meio de experimentação prática, considerando qualidade, autonomia, desempenho e eficiência no consumo de recursos.
 
-Uma das principais práticas que adotei foi a criação de uma **Constituição do Projeto**.
+## Experiência profissional
 
-Ela funciona como a referência de mais alto nível para humanos e agentes de IA, definindo princípios e restrições que devem permanecer estáveis enquanto o produto evolui.
+### Solar Coca-Cola
 
-```text
-                    Constituição do Projeto
-                              │
-                              ▼
-                 Arquitetura & Regras de Negócio
-                              │
-                              ▼
-                      Contexto do Projeto
-                              │
-                              ▼
-                    Skills Especializadas
-                              │
-                              ▼
-                         Agentes de IA
-                              │
-                              ▼
-         Investigar → Planejar → Implementar → Validar
-                              │
-                              ▼
-                       Decisão Humana
-```
+Desenvolvimento de sistemas corporativos, integrações SAP, modernização de serviços legados e soluções relacionadas a recursos humanos, operações comerciais e logística.
 
-Uma Constituição pode definir:
+### Ioasys
 
-`Princípios Arquiteturais` · `Princípios de Produto` · `Invariantes de Negócio` · `Limites de Segurança` · `Padrões de Engenharia` · `Critérios de Decisão` · `Requisitos de Evidência`
+Engenharia backend, desenvolvimento de APIs, arquiteturas BFF e sistemas utilizando NestJS e DynamoDB.
 
-O objetivo é simples:
+### Memora — Setor Público
 
-> Evitar que um agente resolva corretamente uma tarefa isolada enquanto piora o produto como um todo.
+Desenvolvimento e modernização de sistemas governamentais, incluindo projetos relacionados ao Ministério da Integração e do Desenvolvimento Regional, à Casa Civil e à Presidência da República.
+
+Experiência com Laravel, Oracle, PostgreSQL, PostGIS, integrações governamentais e autenticação Gov.br.
+
+## Flow Systems
+
+Fundador de uma empresa de tecnologia voltada à construção de produtos digitais e soluções de software.
+
+Entre os produtos e iniciativas que desenvolvo estão:
+
+- **Flow MaAI:** atendimento, automação conversacional, inteligência artificial e gestão de operações via WhatsApp.
+- **Flow Vendas:** plataforma de gestão comercial e operacional.
+- **Flow Fiscal:** iniciativa de desenvolvimento de uma infraestrutura para integração e emissão de documentos fiscais eletrônicos.
+- **Ikkan:** projeto de orquestração de engenharia de software com inteligência artificial, agentes especializados e abordagem local-first.
+
+Busco transformar conhecimento técnico em produtos úteis, sustentáveis e capazes de evoluir continuamente.
+
+## Engenharia além do software
+
+Minha curiosidade pela engenharia vai além do universo digital. Tenho interesse em mecânica, tecnologia automotiva, funcionamento de sistemas físicos e experimentação prática.
+
+Ao longo dos anos, desenvolvi projetos envolvendo carros e motocicletas, explorando funcionamento, desempenho, eficiência, comportamento mecânico e possibilidades de melhoria.
+
+A investigação, a formulação de hipóteses, a experimentação e a análise de resultados fazem parte da maneira como abordo esses projetos, assim como na engenharia de software.
+
+Um exemplo dessa trajetória é o projeto da Yamaha XTZ 125, que começou como uma simples manutenção e evoluiu para um trabalho contínuo de investigação mecânica e experimentação, com decisões técnicas e resultados documentados.
+
+[Conheça o projeto XTZ 125](https://medium.com/@pedroigormt2214/xtz-125-parte-1-quando-uma-manuten%C3%A7%C3%A3o-simples-se-transformou-em-um-projeto-a27b6de913af)
+
+## Filosofia
+
+Compreender antes de modificar. Experimentar antes de concluir. Simplificar sem comprometer a qualidade.
+
+Independentemente da tecnologia ou do domínio, meu interesse está em entender como os sistemas funcionam e como podem funcionar melhor.
 
 ---
 
-## 🧠 Como trabalho com IA
-
-| Prática                                | Aplicação                                                             |
-| -------------------------------------- | --------------------------------------------------------------------- |
-| **Constituições de Projeto**           | Princípios persistentes de produto e engenharia                       |
-| **Skills Customizadas**                | Conhecimento e workflows reutilizáveis para tarefas especializadas    |
-| **Context Engineering**                | Estruturação do que um agente precisa compreender antes de agir       |
-| **Agentes conscientes do repositório** | Trabalho direto com código, documentação e arquitetura reais          |
-| **Workflows Agentivos**                | Investigação → planejamento → implementação → validação               |
-| **Análise de Negócio**                 | Compreensão e validação de regras complexas de domínio                |
-| **Análise Arquitetural**               | Avaliação das mudanças considerando o sistema inteiro                 |
-| **Code Review**                        | Identificação de inconsistências, regressões e riscos                 |
-| **Documentação**                       | Conhecimento técnico e de produto próximo da implementação            |
-| **Avaliação de Modelos**               | Comparação de modelos para raciocínio, código, contexto e ferramentas |
-| **IA Local**                           | Execução e avaliação de modelos e configurações de inferência locais  |
-| **Human-in-the-loop**                  | Decisões relevantes de arquitetura e produto permanecem humanas       |
-
----
-
-# 🏢 Experiência Profissional Selecionada
-
-### 🥤 Solar Coca-Cola
-
-| Projeto            | Atuação                                                             | Stack / Temas                 |
-| ------------------ | ------------------------------------------------------------------- | ----------------------------- |
-| **Workflow RH**    | Fluxos de recrutamento e colaboradores com integrações corporativas | NestJS · Next.js · SQL Server |
-| **GIP Promo**      | Processos comerciais e promocionais integrados ao SAP               | Backend · SAP · APIs          |
-| **TMS**            | Modernização de serviços legados relacionados a transporte          | .NET · Node.js                |
-| **SAP REST / RFC** | Camada moderna de APIs para integrações SAP                         | NestJS · REST · RFC · SAP     |
-
-Workflows de engenharia assistidos por IA também foram incorporados ao processo de desenvolvimento, incluindo contexto estruturado, regras específicas de projeto e apoio de agentes em análise e implementação.
-
----
-
-### 🏛 Sistemas do Setor Público
-
-| Projeto                       | Atuação                                                                   | Stack / Temas                    |
-| ----------------------------- | ------------------------------------------------------------------------- | -------------------------------- |
-| **Sistema de Tarifas**        | Manutenção, novas funcionalidades, releases, CI/CD e integrações externas | PHP · PostgreSQL · SEI           |
-| **SGSE — Sanções Éticas**     | Modernização de aplicação legada e integrações governamentais             | Laravel · Oracle · Gov.br · APIs |
-| **InfoAP — Acervos Privados** | Migração e modernização de aplicação PHP legada                           | Laravel · Oracle                 |
-
-A mesma abordagem de engenharia assistida por IA é aplicada nesses ambientes quando apropriado, adaptando **constituições, skills, contexto e agentes** a cada base de código e domínio.
-
----
-
-### 🔀 FlowHub
-
-O FlowHub se tornou um dos projetos mais importantes na evolução da forma como trabalho com IA.
-
-Ele se transformou em um ambiente prático de experimentação com:
-
-`Constituições de Projeto` · `Skills Customizadas` · `Agentes Especializados` · `Context Engineering` · `Análise de Produto` · `Análise Arquitetural` · `Workflows Agentivos` · `Validação`
-
-A principal pergunta gradualmente deixou de ser:
-
-> A IA consegue escrever esse código?
-
-e passou a ser:
-
-> **Como fazer um agente de IA contribuir de forma confiável para um produto real, compreendendo sua arquitetura, regras de negócio, contexto e restrições?**
-
-Muitas das práticas que hoje aplico em outros projetos evoluíram a partir dos aprendizados obtidos durante a construção e evolução do FlowHub.
-
----
-
-### 💬 Sistemas Conversacionais & Automação
-
-Também trabalhei com automação de processos e sistemas conversacionais, incluindo fluxos e integrações baseados em WhatsApp.
-
-`NestJS` · `React Native` · `APIs` · `WhatsApp` · `Automação` · `Integrações`
-
----
-
-# ☁️ Cloud & Serverless
-
-Trabalho tanto com infraestrutura tradicional quanto com plataformas modernas gerenciadas, escolhendo a abordagem de acordo com o produto em vez de forçar uma arquitetura específica.
-
-### Plataformas
-
-`Vercel` · `Supabase` · `Neon` · `MongoDB Atlas` · `AWS`
-
-### Áreas
-
-`Serverless Functions` · `PostgreSQL Gerenciado` · `MongoDB Gerenciado` · `Autenticação` · `Storage` · `Realtime` · `Edge` · `CI/CD`
-
-Gosto especialmente de arquiteturas em que serviços gerenciados permitem que equipes pequenas construam e operem produtos sem carregar complexidade de infraestrutura desnecessária.
-
----
-
-# 🏍 Engenharia Além do Software
-
-## Yamaha XTZ 125
-
-O que começou como uma manutenção de motocicleta acabou se tornando um projeto de longo prazo de engenharia e experimentação.
-
-Documento modificações, raciocínio técnico, testes e resultados observados enquanto exploro áreas como:
-
-`Admissão` · `Fluxo de Ar` · `Carburação` · `Ignição` · `Massa Rotativa` · `Escape` · `Relações de Transmissão` · `Rodas e Pneus` · `Configurações Rua / Off-road`
-
-### 📖 Diário do Projeto
-
-[**XTZ 125 — Parte 1: Quando uma manutenção simples se transformou em um projeto →**](https://medium.com/@pedroigormt2214/xtz-125-parte-1-quando-uma-manuten%C3%A7%C3%A3o-simples-se-transformou-em-um-projeto-a27b6de913af)
-
-A série documenta a evolução do projeto, decisões técnicas, experimentos e resultados.
-
----
-
-<p align="center">
-  <strong>Backend Engineering · Applied AI · Cloud & Serverless · Product Engineering</strong>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/pedroinbezerra/">LinkedIn</a>
-  ·
-  <a href="https://medium.com/@pedroigormt2214">Medium</a>
-  ·
-  <a href="https://wa.me/5585986701595">WhatsApp</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/pedroinbezerra/) · [Medium](https://medium.com/@pedroigormt2214) · [Flow Systems](https://www.flowofc.com.br/)
